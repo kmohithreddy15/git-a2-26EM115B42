@@ -1,0 +1,13 @@
+* 31532a6 add dark theme expriment
+*   cd31a09 Merge branch 'feature/sponsors'
+|\  
+| * 38cad32 add sponsors page
+* |   2b850bc Merge feature/registration into main
+|\ \  
+| * | 2b8580f add registration page
+| |/  
+* / ed7e116 update college fest footer
+|/  
+* 2b2cba0 add cultural event details
+* 133a554 add fest schedule heading
+* dcf12ef create base college fest website
